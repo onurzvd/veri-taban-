@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-900 font-sans antialiased;
+  }
+}
+
+.sql-code {
+  @apply font-mono bg-slate-900 text-emerald-400 p-4 rounded-lg overflow-x-auto my-2 shadow-inner;
+}
+
+.keyword { @apply text-pink-400 font-bold; }
+.table-name { @apply text-blue-300; }
+.column-name { @apply text-yellow-200; }
+.string { @apply text-orange-300; }
+.comment { @apply text-slate-500 italic; }
